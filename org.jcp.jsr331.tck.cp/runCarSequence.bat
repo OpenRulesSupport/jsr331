@@ -6,5 +6,6 @@ rem set SOLVER=CHOCO
 set SOLVER=MAXICP
 rem set SOLVER=JSETL
 rem set SOLVER=SUGAR
+
 call .\run
 pause
